@@ -1,0 +1,149 @@
+{
+  "environment": "LunarLander-v3",
+  "success_reward_threshold": 200,
+  "expert_threshold": 250,
+  "expert": {
+    "reward_mean": 283.5,
+    "cross_seed_std": 0.69,
+    "per_seed_std_mean": 29.4,
+    "per_seed_std_cross_seed_std": 0.4,
+    "success_rate": 0.984,
+    "success_cross_seed_std": 0.0023,
+    "mean_length": 218.2,
+    "evaluation": "5 seeds x 500 episodes"
+  },
+  "imitation_dataset_size": {
+    "50": {
+      "reward_mean": 261.7,
+      "cross_seed_std": 1.51,
+      "per_seed_std_mean": 62.7,
+      "per_seed_std_cross_seed_std": 2.2,
+      "success_rate": 0.89,
+      "success_cross_seed_std": 0.0067,
+      "mean_length": 246.3
+    },
+    "100": {
+      "reward_mean": 249.7,
+      "cross_seed_std": 3.29,
+      "per_seed_std_mean": 75.8,
+      "per_seed_std_cross_seed_std": 3.2,
+      "success_rate": 0.858,
+      "success_cross_seed_std": 0.0114,
+      "mean_length": 220.8
+    },
+    "500": {
+      "reward_mean": 277.7,
+      "cross_seed_std": 1.31,
+      "per_seed_std_mean": 42.6,
+      "per_seed_std_cross_seed_std": 2.55,
+      "success_rate": 0.955,
+      "success_cross_seed_std": 0.0086,
+      "mean_length": 222.0
+    },
+    "1000": {
+      "reward_mean": 274.4,
+      "cross_seed_std": 2.77,
+      "per_seed_std_mean": 47.8,
+      "per_seed_std_cross_seed_std": 3.57,
+      "success_rate": 0.937,
+      "success_cross_seed_std": 0.0163,
+      "mean_length": 229.4
+    }
+  },
+  "training_validation": {
+    "50": {
+      "stopped_epoch": 2000,
+      "train_loss": 0.0455,
+      "val_loss": 0.0906,
+      "train_acc": 1.0,
+      "val_acc": 1.0
+    },
+    "100": {
+      "stopped_epoch": 2000,
+      "train_loss": 0.161,
+      "val_loss": 0.5693,
+      "train_acc": 0.989,
+      "val_acc": 0.8
+    },
+    "500": {
+      "stopped_epoch": 2000,
+      "train_loss": 0.0753,
+      "val_loss": 0.1168,
+      "train_acc": 0.996,
+      "val_acc": 0.96
+    },
+    "1000": {
+      "stopped_epoch": 2000,
+      "train_loss": 0.0977,
+      "val_loss": 0.0687,
+      "train_acc": 0.992,
+      "val_acc": 1.0
+    }
+  },
+  "few_shot": [
+    {
+      "strategy": "Truly Random",
+      "k": 50,
+      "train_samples": 50,
+      "reward_mean": -164.3,
+      "std": 4.5,
+      "success_rate": 0.034
+    },
+    {
+      "strategy": "Truly Random",
+      "k": 100,
+      "train_samples": 100,
+      "reward_mean": 133.4,
+      "std": 4.0,
+      "success_rate": 0.459
+    },
+    {
+      "strategy": "Random (curated)",
+      "k": 50,
+      "train_samples": 50,
+      "reward_mean": 40.2,
+      "std": 1.6,
+      "success_rate": 0.062
+    },
+    {
+      "strategy": "Random (curated)",
+      "k": 100,
+      "train_samples": 100,
+      "reward_mean": 209.9,
+      "std": 3.1,
+      "success_rate": 0.687
+    },
+    {
+      "strategy": "KMeans",
+      "k": 50,
+      "train_samples": 50,
+      "reward_mean": 261.7,
+      "std": 1.5,
+      "success_rate": 0.89
+    },
+    {
+      "strategy": "KMeans",
+      "k": 100,
+      "train_samples": 100,
+      "reward_mean": 249.7,
+      "std": 3.3,
+      "success_rate": 0.858
+    },
+    {
+      "strategy": "KMeans + X-Flip",
+      "k": 50,
+      "train_samples": 100,
+      "reward_mean": 243.4,
+      "std": 2.0,
+      "success_rate": 0.867
+    },
+    {
+      "strategy": "KMeans + X-Flip",
+      "k": 100,
+      "train_samples": 200,
+      "reward_mean": 249.8,
+      "std": 2.8,
+      "success_rate": 0.863
+    }
+  ]
+}

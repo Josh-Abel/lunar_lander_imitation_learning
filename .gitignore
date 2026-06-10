@@ -1,0 +1,33 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# Generated training artifacts
+data/*
+models/*
+outputs/*
+videos/*
+
+# Keep lightweight folder documentation and checked-in summaries.
+!data/README.md
+!models/README.md
+!outputs/README.md
+!outputs/results_summary.json
+!videos/README.md
+
+# Large generated files should be regenerated locally or uploaded as releases.
+*.npz
+*.pt
+*.pth
+*.zip
+*.mp4
+*.mov
+*.gif
+*.avi
+*.log
+monitor.csv
+logs/
